@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "dist",
+    "rootDir": "src",
+
+    "strict": true,
+    "module": "NodeNext",
+    "target": "ES2022",
+    "moduleResolution": "NodeNext",
+    "skipLibCheck": true,
+
+    "baseUrl": ".",
+    "paths": {
+      "@last-stay/shared": ["../shared"],
+      "@last-stay/api-schema": ["../api-schema"]
+    }
+  },
+  "references": [
+    { "path": "../shared" },
+    { "path": "../api-schema" }
+  ],
+  "include": ["src"]
+}
